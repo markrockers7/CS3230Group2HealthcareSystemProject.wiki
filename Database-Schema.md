@@ -1,2 +1,2 @@
-Here is our most current Database Relational Schema. Updated 9/24
-<img width="803" height="978" alt="Sprint1DB-2" src="https://github.com/user-attachments/assets/3284d3d0-8cee-4e2a-89c1-43ba5bb2b833" />
+Here is our most current Database Relational Schema. Updated 10/10
+<img width="803" height="1038" alt="fixedDB" src="https://github.com/user-attachments/assets/c68f77b6-1baa-42b3-9b75-ed659db6d71e" />
