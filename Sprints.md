@@ -17,8 +17,8 @@
 - Actual Time: 4 hours
 
 **Create Appointment**
-- Estimated Time: 3
-- Actual Time: 4
+- Estimated Time: 3 hours
+- Actual Time: 4 hours
 
 **Search For a Patient**
 - Estimated Time: 3 hours
