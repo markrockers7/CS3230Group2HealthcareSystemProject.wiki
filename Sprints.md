@@ -9,8 +9,8 @@
 - Actual Time: 5 hours
 
 **Add/View/Update Nurse**
-- Estimated Time: 6 hours
-- Actual Time: 6 hours
+- Estimated Time: 8 hours
+- Actual Time: 11 hours
 
 **Register/Edit a Patient**
 - Estimated Time: 5 hours
