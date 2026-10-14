@@ -4,10 +4,6 @@
 - Estimated Time: 5 hours
 - Actual Time: 3 hours
 
-**Add/Update Admin**
-- Estimated Time: 
-- Actual Time: 5 hours
-
 **Add/View/Update Nurse**
 - Estimated Time: 8 hours
 - Actual Time: 11 hours
